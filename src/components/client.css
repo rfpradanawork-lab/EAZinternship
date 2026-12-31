@@ -1,0 +1,292 @@
+.auth {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  background: radial-gradient(ellipse at top, #0c373b, transparent 70%);
+}
+.auth form {
+  width: min(430px, 92%);
+}
+.auth .btn,
+.work .btn {
+  width: 100%;
+  margin: 7px 0;
+  font-size: 14px;
+}
+.auth form > a:last-child {
+  display: block;
+  text-align: center;
+  margin: 18px auto;
+  color: var(--mint);
+}
+label {
+  display: block;
+  font-size: 14px;
+  margin: 16px 0;
+  line-height: 1.6;
+}
+input:not([type="checkbox"]):not([type="file"]),
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  background: #08111c;
+  border: 1px solid #334458;
+  padding: 12px;
+  border-radius: 9px;
+  outline-color: var(--mint);
+  color: white;
+}
+input[type="checkbox"] {
+  accent-color: var(--teal);
+}
+.work {
+  padding-bottom: 80px;
+  overflow-wrap: anywhere;
+}
+.work .bar {
+  margin-bottom: 32px;
+}
+.split {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.work .panel {
+  margin: 14px 0;
+  min-width: 0;
+}
+.work h3 {
+  margin-top: 0;
+}
+.warn button {
+  padding: 8px;
+  border-radius: 8px;
+  background: #233147;
+}
+.drop {
+  position: relative;
+  border: 1px dashed var(--teal);
+  border-radius: 14px;
+  text-align: center;
+  padding: 40px 8px;
+  cursor: pointer;
+}
+.drop svg {
+  margin: 0 auto 12px;
+}
+.warn,
+[role="alert"] {
+  font-size: 13px;
+  color: #ffbd76;
+}
+.warn button {
+  margin: 4px;
+}
+aside {
+  position: sticky;
+  top: 10px;
+  max-height: 96vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+@media (max-width: 850px) {
+  .split {
+    display: block;
+  }
+  aside {
+    position: static;
+    max-height: none;
+  }
+  .work .bar {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 0;
+  }
+  .work .actions {
+    font-size: 13px;
+  }
+  .panel {
+    padding: 18px;
+  }
+}
+
+.editor,
+fieldset {
+  min-width: 0;
+}
+.editor .panel {
+  padding: 20px 22px;
+  border-radius: 16px;
+}
+.editor .item {
+  background: #101925;
+}
+.sticky-head {
+  position: sticky;
+  top: 8px;
+  z-index: 2;
+  box-shadow: 0 10px 30px #02060d99;
+}
+.rowhead,
+.reset,
+.copy,
+.warn strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rowhead {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.rowhead label,
+.rowhead h3 {
+  margin: 0 auto 0 0;
+  font-weight: 650;
+}
+.rowhead label {
+  font-size: 15px;
+}
+.rowhead code {
+  color: #8095ac;
+  margin-right: 5px;
+}
+.rowhead strong,
+.reset,
+.copy {
+  font-size: 13px;
+  color: var(--mint);
+}
+.reset {
+  color: #bbc8d9;
+}
+.copy,
+.pill {
+  background: #163438;
+  border: 1px solid #215451;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.copy:hover {
+  border-color: var(--mint);
+}
+.copy svg {
+  width: 15px;
+  height: 15px;
+}
+.pill {
+  font-size: 11px;
+  padding: 4px 9px;
+  border: 0;
+  border-radius: 18px;
+}
+.source {
+  color: #8bd6ff;
+  background: #142f48;
+}
+.enriched {
+  color: #c7b3ff;
+  background: #292744;
+}
+.done,
+.done svg {
+  background: #0c402e;
+  color: #75f3ae;
+}
+progress {
+  width: 100%;
+  height: 5px;
+  display: block;
+  margin: 14px 0;
+  accent-color: var(--pulse);
+  border-radius: 6px;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #263a4c;
+}
+progress::-webkit-progress-value {
+  background: var(--pulse);
+}
+.item textarea {
+  margin-top: 12px;
+  line-height: 1.55;
+  resize: vertical;
+  font-size: 15px;
+  field-sizing: content;
+  scroll-margin-top: 190px;
+}
+.warn {
+  border-radius: 8px;
+  background: #372c21;
+  padding: 12px;
+  margin-top: 8px;
+  line-height: 1.65;
+}
+.warn strong {
+  margin-bottom: 4px;
+}
+.warn svg {
+  color: inherit;
+}
+.drop span {
+  display: block;
+  margin-top: 8px;
+  color: #adbdcf;
+  font-size: 12px;
+}
+.drop:focus-within,
+.drop:hover {
+  background: #103135;
+}
+select {
+  display: block;
+  padding: 12px;
+  background: #0c1725;
+  border: 1px solid #384958;
+  border-radius: 9px;
+  width: 100%;
+  margin-top: 10px;
+}
+@media (max-width: 640px) {
+  .editor .panel {
+    padding: 14px;
+  }
+  .rowhead label {
+    width: 100%;
+  }
+  .rowhead .copy {
+    margin-left: auto;
+  }
+  .sticky-head .copy {
+    margin: 0;
+  }
+  .reset,
+  .copy {
+    font-size: 12px;
+  }
+  .copy {
+    padding: 7px;
+  }
+  .rowhead h3 {
+    font-size: 17px;
+  }
+  .rowhead strong {
+    font-size: 12px;
+  }
+  .rowhead {
+    gap: 6px;
+  }
+}
+
+.drop input[type="file"] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

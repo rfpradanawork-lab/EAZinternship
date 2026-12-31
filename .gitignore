@@ -1,0 +1,13 @@
+node_modules
+.next
+.env*
+!.env.example
+*.db*
+profiles/
+__pycache__/
+.venv/
+*.tsbuildinfo
+next-env.d.ts
+*.dpapi
+*.sqlite*
+/uploads/
